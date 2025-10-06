@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  background-color: rgb(42, 121, 42);
+}
+
+h1 {
+  font-size: 100px;
+  text-align: center;
+  color: rgb(187, 197, 50);
+}
+
+/* #center{
+
+    width: 80%;
+    height: 700px;
+    background: #178520d8;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    font-size: 1.5rem;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    margin: auto
+
+} */
+
+.table {
+  width: 70vw; /* ocupa todo el ancho */
+  height: 30vw; /* igual que el radio, la mitad del ancho */
+  background: #0b6623; /* verde casino */
+  border-bottom-left-radius: 50%;
+  border-bottom-right-radius: 50%;
+  border: 5px solid #5a2e0e; /* borde madera */
+  border-top: none;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.7);
+  margin: auto;
+}
+
+
+.dealerText {
+  position: absolute;
+  top: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff;
+  font-size: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  background: #0b662300;
+}
+.playerText {
+  position: absolute;
+  top: 63%;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff;
+  font-size: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  background: #0b662300;
+}
+
+
+.buttons{
+border: 0px;
+margin-top: 50px ;
+margin-left:38% ;
+width: 70vw;
+
+
+}
+
+.startGame {
+  width: 150px;
+  height: 30px;
+  background-color: #2b7eb6;
+}
+.hit {
+
+    width: 150px;
+    height: 30px;
+    background-color: #58aa28;
+
+}
+.stand {
+    width: 150px;
+    height: 30px;
+    background-color: #b30808;
+
+
+}
