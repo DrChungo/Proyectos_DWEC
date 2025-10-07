@@ -2,6 +2,9 @@ function startGame() {
   console.log("Holas");
 
   let deck = createAndMixDeck();
+
+ console.log( drawCard(deck));
+ 
 }
 
 
@@ -40,12 +43,15 @@ function createAndMixDeck() {
 }
 
 
-function drawCard(deck) {
-  for (let i = deck.length - 1; i < 0; i--) {
-    return deck[i];
-    console.log("hola");
-    
+ function drawCard(deck) {
+   for (let i = deck.length - 1; i > 0; i--) {
+     return deck[i];
   }
-}
+ }
+
+ function getCardValue(card){
+  const valor=card.slice(0,-1);
+
+ }
 
 startGame();
